@@ -1,0 +1,37 @@
+[35m[1mScanning dependencies of target cfear_radarodometry[0m
+[  5%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_driver.cpp.o[0m
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:[m[K In member function ‘[01m[Kvoid CFEAR_Radarodometry::radarDriver::Process()[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:80:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kml[m[K’ is not a member of ‘[01m[Kcv[m[K’
+   80 |         cv::Ptr<cv::[01;31m[Kml[m[K::EM> em_model = cv::ml::EM::create();
+      |                     [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:80:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kml[m[K’ is not a member of ‘[01m[Kcv[m[K’
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:80:27:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   80 |         cv::Ptr<cv::ml::EM[01;31m[K>[m[K em_model = cv::ml::EM::create();
+      |                           [01;31m[K^[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:80:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv::ml[m[K’ has not been declared
+   80 |         cv::Ptr<cv::ml::EM> em_model = cv::[01;31m[Kml[m[K::EM::create();
+      |                                            [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:81:17:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   81 |         em_model[01;31m[K->[m[KsetClustersNumber(par.gmm_num_clusters);
+      |                 [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:82:17:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   82 |         em_model[01;31m[K->[m[KsetCovarianceMatrixType(cv::ml::EM::COV_MAT_GENERIC);
+      |                 [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:82:47:[m[K [01;31m[Kerror: [m[K‘[01m[Kcv::ml[m[K’ has not been declared
+   82 |         em_model->setCovarianceMatrixType(cv::[01;31m[Kml[m[K::EM::COV_MAT_GENERIC);
+      |                                               [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:85:17:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   85 |         em_model[01;31m[K->[m[KtrainEM(samples_mat);
+      |                 [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:88:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   88 |         cv::Mat means = em_model[01;31m[K->[m[KgetMeans();
+      |                                 [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:89:45:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   89 |         std::vector<cv::Mat> covs = em_model[01;31m[K->[m[KgetCovs();
+      |                                             [01;31m[K^~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:90:35:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+   90 |         cv::Mat weights = em_model[01;31m[K->[m[KgetWeights();
+      |                                   [01;31m[K^~[m[K
+make[2]: *** [CMakeFiles/cfear_radarodometry.dir/build.make:141: CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_driver.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:1549: CMakeFiles/cfear_radarodometry.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

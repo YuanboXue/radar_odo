@@ -1,0 +1,11 @@
+[  0%] Built target _alignment_checker_generate_messages_check_deps_AlignmentData
+[  6%] [32m[1mLinking CXX shared library /root/tbv_ws/devel/.private/alignment_checker/lib/libalignment_checker.so[0m
+[ 31%] Built target alignment_checker_generate_messages_cpp
+[ 31%] Built target alignment_checker_generate_messages_nodejs
+[ 31%] Built target alignment_checker_generate_messages_py
+[ 37%] Built target alignment_checker_generate_messages_lisp
+[ 50%] Built target alignment_checker_generate_messages_eus
+[ 50%] Built target alignment_checker_generate_messages
+[ 87%] Built target alignment_checker
+[ 93%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/alignment_checker/lib/alignment_checker/evaluate_scans[0m
+[100%] Built target evaluate_scans

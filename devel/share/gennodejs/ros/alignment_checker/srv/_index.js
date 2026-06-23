@@ -1,0 +1,1 @@
+/root/tbv_ws/devel/.private/alignment_checker/share/gennodejs/ros/alignment_checker/srv/_index.js

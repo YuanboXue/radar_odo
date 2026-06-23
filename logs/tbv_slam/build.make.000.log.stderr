@@ -1,0 +1,100 @@
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:[m[K In member function ‘[01m[Kvoid tbv_slam::CeresLeastSquares::BuildOptimizationProblem()[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:41:33:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   41 |   ceres::LocalParameterization* [01;35m[Kquaternion_local_parameterization[m[K = new ceres::EigenQuaternionParameterization;
+      |                                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:41:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigenQuaternionParameterization[m[K’ is deprecated: Use EigenQuaternionManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   41 |   ceres::LocalParameterization* quaternion_local_parameterization = new ceres::[01;35m[KEigenQuaternionParameterization[m[K;
+      |                                                                                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/local_parameterization.h:233:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  233 |     CERES_EXPORT [01;36m[KEigenQuaternionParameterization[m[K
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:44:67:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   44 |                                  quaternion_local_parameterization[01;35m[K)[m[K;
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  395 |   void [01;36m[KSetParameterization[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:46:67:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   46 |                                  quaternion_local_parameterization[01;35m[K)[m[K;
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  395 |   void [01;36m[KSetParameterization[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:2[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]

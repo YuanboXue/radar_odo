@@ -1,0 +1,1 @@
+/root/tbv_ws/devel/.private/alignment_checker/share/roseus/ros/alignment_checker/srv/AlignmentData.l

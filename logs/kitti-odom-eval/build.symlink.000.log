@@ -1,0 +1,3 @@
+Symlinking /root/tbv_ws/devel/lib/pkgconfig/kitti-odom-eval.pc
+Symlinking /root/tbv_ws/devel/share/kitti-odom-eval/cmake/kitti-odom-evalConfig.cmake
+Symlinking /root/tbv_ws/devel/share/kitti-odom-eval/cmake/kitti-odom-evalConfig-version.cmake

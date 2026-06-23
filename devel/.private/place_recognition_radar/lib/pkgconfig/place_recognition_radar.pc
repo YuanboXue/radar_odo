@@ -1,0 +1,8 @@
+prefix=/root/tbv_ws/devel/.private/place_recognition_radar
+
+Name: place_recognition_radar
+Description: Description of place_recognition_radar
+Version: 0.0.0
+Cflags: -I/root/tbv_ws/src/tbv_slam_public/place_recognition_radar/include
+Libs: -L${prefix}/lib -lplace_recognition_radar
+Requires: roscpp tf nav_msgs rospy cv_bridge image_transport pcl_ros pcl_conversions cfear_radarodometry

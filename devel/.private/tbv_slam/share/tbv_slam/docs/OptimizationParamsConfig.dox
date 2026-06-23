@@ -1,0 +1,13 @@
+\subsubsection parameters ROS parameters
+
+Reads and maintains the following parameters on the ROS server
+
+- \b "~replace_cov_by_identity" : \b [bool] Replace Cov. by Identity min: False, default: True, max: True
+- \b "~odom_vxx" : \b [double] Translation scaler min: 0.0, default: 0.01, max: 1.0
+- \b "~odom_vyy" : \b [double] X scaler min: 0.0, default: 0.01, max: 1.0
+- \b "~odom_vtt" : \b [double] Y scaler min: 0.0, default: 0.001, max: 1.0
+- \b "~loop_vxx" : \b [double] Translation scaler min: 0.0, default: 0.01, max: 1.0
+- \b "~loop_vyy" : \b [double] X scaler min: 0.0, default: 0.01, max: 1.0
+- \b "~loop_vtt" : \b [double] Y scaler min: 0.0, default: 0.001, max: 1.0
+- \b "~loop_scaling" : \b [double] loop scaler min: 0.0, default: 500000.0, max: 1000000.0
+

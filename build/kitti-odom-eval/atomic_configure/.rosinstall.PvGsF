@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /root/tbv_ws/devel/.private/kitti-odom-eval/setup.sh

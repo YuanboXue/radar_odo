@@ -1,0 +1,8 @@
+prefix=/root/tbv_ws/install
+
+Name: cfear_radarodometry
+Description: Description of cfear_radarodometry
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lcfear_radarodometry
+Requires: roscpp laser_geometry sensor_msgs tf_conversions tf geometry_msgs

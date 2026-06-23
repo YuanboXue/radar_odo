@@ -1,0 +1,8 @@
+prefix=/root/tbv_ws/devel/.private/cfear_radarodometry
+
+Name: cfear_radarodometry
+Description: Description of cfear_radarodometry
+Version: 0.0.0
+Cflags: -I/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/include
+Libs: -L${prefix}/lib -lcfear_radarodometry
+Requires: roscpp laser_geometry sensor_msgs tf_conversions tf geometry_msgs

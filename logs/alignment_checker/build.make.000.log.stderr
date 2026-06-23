@@ -1,0 +1,13 @@
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/src/alignment_checker/DataHandler.cpp:[m[K In member function ‘[01m[Kvirtual std::shared_ptr<CorAlignment::PoseScan> CorAlignment::FiledataHandler::Next()[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/src/alignment_checker/DataHandler.cpp:11:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K-Wreturn-type[m[K]
+   11 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/src/alignment_checker/alignmentinterface.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/src/alignment_checker/ScanType.cpp:[m[K In function ‘[01m[KCorAlignment::scan_type CorAlignment::Str2Scan(const string&)[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/src/alignment_checker/ScanType.cpp:41:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+   41 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K

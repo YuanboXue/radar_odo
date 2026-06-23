@@ -1,0 +1,8 @@
+Symlinking /root/tbv_ws/devel/lib/libcfear_radarodometry.so
+Symlinking /root/tbv_ws/devel/lib/cfear_radarodometry/offline_odometry
+Symlinking /root/tbv_ws/devel/lib/cfear_radarodometry/eval_node
+Symlinking /root/tbv_ws/devel/lib/cfear_radarodometry/radar_filter_node
+Symlinking /root/tbv_ws/devel/lib/cfear_radarodometry/cfear_radarodometry_node
+Symlinking /root/tbv_ws/devel/lib/pkgconfig/cfear_radarodometry.pc
+Symlinking /root/tbv_ws/devel/share/cfear_radarodometry/cmake/cfear_radarodometryConfig-version.cmake
+Symlinking /root/tbv_ws/devel/share/cfear_radarodometry/cmake/cfear_radarodometryConfig.cmake

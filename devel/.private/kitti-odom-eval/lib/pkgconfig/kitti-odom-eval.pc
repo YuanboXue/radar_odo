@@ -1,0 +1,8 @@
+prefix=/root/tbv_ws/devel/.private/kitti-odom-eval
+
+Name: kitti-odom-eval
+Description: Description of kitti-odom-eval
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

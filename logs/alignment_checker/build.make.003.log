@@ -1,0 +1,9 @@
+[  0%] Built target _alignment_checker_generate_messages_check_deps_AlignmentData
+[ 43%] Built target alignment_checker
+[ 50%] Built target alignment_checker_generate_messages_cpp
+[ 62%] Built target alignment_checker_generate_messages_py
+[ 75%] Built target alignment_checker_generate_messages_lisp
+[ 75%] Built target alignment_checker_generate_messages_nodejs
+[ 87%] Built target alignment_checker_generate_messages_eus
+[ 87%] Built target alignment_checker_generate_messages
+[100%] Built target evaluate_scans

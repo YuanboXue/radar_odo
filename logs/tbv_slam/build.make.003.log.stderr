@@ -1,0 +1,28 @@
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:[m[K In function ‘[01m[Kvoid ReadOptions(int, char**, CFEAR_Radarodometry::OdometryKeyframeFuser::Parameters&, CFEAR_Radarodometry::radarDriver::Parameters&, CFEAR_Radarodometry::EvalTrajectory::Parameters&, cfear_eval_parameters&, training_parameters&, tbv_eval_parameters&, tbv_slam::PoseGraph::Parameters&, tbv_slam::TBVSLAM::Parameters&, tbv_slam::PoseGraphVis::Parameters&)[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:549:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krad_pars[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_par[m[K’?
+  549 |     [01;31m[Krad_pars[m[K.filter_type_ = CFEAR_Radarodometry::Str2filter(vm["filter_type"].as<std::string>());
+      |     [01;31m[K^~~~~~~~[m[K
+      |     [32m[Krad_par[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:552:7:[m[K [01;31m[Kerror: [m[K‘[01m[Krad_pars[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_par[m[K’?
+  552 |       [01;31m[Krad_pars[m[K.gmm_num_clusters = vm["gmm_num_clusters"].as<int>();
+      |       [01;31m[K^~~~~~~~[m[K
+      |       [32m[Krad_par[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:555:7:[m[K [01;31m[Kerror: [m[K‘[01m[Krad_pars[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_par[m[K’?
+  555 |       [01;31m[Krad_pars[m[K.gmm_clutter_threshold = vm["gmm_clutter_threshold"].as<float>();
+      |       [01;31m[K^~~~~~~~[m[K
+      |       [32m[Krad_par[m[K
+make[2]: *** [CMakeFiles/tbv_slam_online.dir/build.make:63: CMakeFiles/tbv_slam_online.dir/src/tbv_slam_online.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:237: CMakeFiles/tbv_slam_online.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

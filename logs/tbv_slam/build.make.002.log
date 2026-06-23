@@ -1,0 +1,146 @@
+[  0%] Built target alignment_checker_generate_messages_py
+[  0%] Built target dynamic_reconfigure_generate_messages_lisp
+[  0%] Built target alignment_checker_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target alignment_checker_generate_messages_nodejs
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target bond_generate_messages_nodejs
+[  0%] Built target alignment_checker_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target pcl_msgs_generate_messages_lisp
+[  0%] Built target pcl_msgs_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_cpp
+[  0%] Built target pcl_msgs_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_py
+[  0%] Built target topic_tools_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target pcl_msgs_generate_messages_py
+[  0%] Built target topic_tools_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_nodejs
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target bond_generate_messages_eus
+[  0%] Built target bond_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target bond_generate_messages_py
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target actionlib_msgs_generate_messages_py
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target pcl_ros_gencfg
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target nodelet_generate_messages_lisp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target tf_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target topic_tools_generate_messages_py
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target bond_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target nodelet_topic_tools_gencfg
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target sensor_msgs_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target alignment_checker_generate_messages_cpp
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_eus
+[  0%] Built target actionlib_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_gencfg
+[  7%] Built target tf2_msgs_generate_messages_cpp
+[  7%] Built target tbv_slam_gencfg
+[  7%] Built target geometry_msgs_generate_messages_nodejs
+[  7%] Built target nodelet_generate_messages_cpp
+[  7%] Built target dynamic_reconfigure_generate_messages_eus
+[ 57%] Built target tbv_slam
+[35m[1mScanning dependencies of target tbv_slam_online[0m
+[ 71%] Built target odometry_training_node
+[ 85%] Built target tbv_slam_offline
+[ 92%] [32mBuilding CXX object CMakeFiles/tbv_slam_online.dir/src/tbv_slam_online.cpp.o[0m
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:673:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kvm[m[K’ was not declared in this scope; did you mean ‘[01m[Ktm[m[K’?
+  673 |   if ([01;31m[Kvm[m[K.count("filter_type"))
+      |       [01;31m[K^~[m[K
+      |       [32m[Ktm[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:674:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kradar_params[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_pars[m[K’?
+  674 |     [01;31m[Kradar_params[m[K.filter_type_ = CFEAR_Radarodometry::Str2filter(vm["filter_type"].as<std::string>());
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+      |     [32m[Krad_pars[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:674:97:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  674 |     radar_params.filter_type_ = CFEAR_Radarodometry::Str2filter(vm["filter_type"].as<std::string[01;31m[K>[m[K());
+      |                                                                                                 [01;31m[K^[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:674:99:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+  674 |     radar_params.filter_type_ = CFEAR_Radarodometry::Str2filter(vm["filter_type"].as<std::string>([01;31m[K)[m[K);
+      |                                                                                                   [01;31m[K^[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:675:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kvm[m[K’ was not declared in this scope; did you mean ‘[01m[Ktm[m[K’?
+  675 |   if ([01;31m[Kvm[m[K.count("gmm_num_clusters"))
+      |       [01;31m[K^~[m[K
+      |       [32m[Ktm[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:676:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kradar_params[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_pars[m[K’?
+  676 |       [01;31m[Kradar_params[m[K.gmm_num_clusters = vm["gmm_num_clusters"].as<int>();
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+      |       [32m[Krad_pars[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:676:65:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kint[m[K’
+  676 |       radar_params.gmm_num_clusters = vm["gmm_num_clusters"].as<[01;31m[Kint[m[K>();
+      |                                                                 [01;31m[K^~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:677:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kvm[m[K’ was not declared in this scope; did you mean ‘[01m[Ktm[m[K’?
+  677 |   if ([01;31m[Kvm[m[K.count("gmm_clutter_threshold"))
+      |       [01;31m[K^~[m[K
+      |       [32m[Ktm[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:678:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kradar_params[m[K’ was not declared in this scope; did you mean ‘[01m[Krad_pars[m[K’?
+  678 |       [01;31m[Kradar_params[m[K.gmm_clutter_threshold = vm["gmm_clutter_threshold"].as<float>();
+      |       [01;31m[K^~~~~~~~~~~~[m[K
+      |       [32m[Krad_pars[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:678:75:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kfloat[m[K’
+  678 |       radar_params.gmm_clutter_threshold = vm["gmm_clutter_threshold"].as<[01;31m[Kfloat[m[K>();
+      |                                                                           [01;31m[K^~~~~[m[K
+make[2]: *** [CMakeFiles/tbv_slam_online.dir/build.make:63: CMakeFiles/tbv_slam_online.dir/src/tbv_slam_online.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:237: CMakeFiles/tbv_slam_online.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

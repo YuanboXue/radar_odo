@@ -1,0 +1,8 @@
+prefix=/root/tbv_ws/devel/.private/alignment_checker
+
+Name: alignment_checker
+Description: Description of alignment_checker
+Version: 0.0.0
+Cflags: -I/root/tbv_ws/devel/.private/alignment_checker/include -I/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include
+Libs: -L${prefix}/lib -lalignment_checker
+Requires: geometry_msgs eigen_conversions pcl_ros roscpp rospy sensor_msgs std_msgs tf_conversions tf genmsg tf_conversions cfear_radarodometry message_generation

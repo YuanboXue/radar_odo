@@ -1,0 +1,302 @@
+[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target alignment_checker_generate_messages_py[0m
+[35m[1mScanning dependencies of target alignment_checker_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target alignment_checker_generate_messages_lisp[0m
+[  0%] Built target alignment_checker_generate_messages_py
+[  0%] Built target alignment_checker_generate_messages_lisp
+[  0%] Built target alignment_checker_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_lisp
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target alignment_checker_generate_messages_eus[0m
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_lisp[0m
+[  0%] Built target nav_msgs_generate_messages_lisp
+[  0%] Built target nav_msgs_generate_messages_eus
+[  0%] Built target nav_msgs_generate_messages_cpp
+[  0%] Built target alignment_checker_generate_messages_eus
+[35m[1mScanning dependencies of target topic_tools_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target topic_tools_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target topic_tools_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target topic_tools_generate_messages_eus[0m
+[  0%] Built target topic_tools_generate_messages_cpp
+[  0%] Built target topic_tools_generate_messages_nodejs
+[  0%] Built target topic_tools_generate_messages_lisp
+[  0%] Built target topic_tools_generate_messages_eus
+[35m[1mScanning dependencies of target std_srvs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target std_srvs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target pcl_msgs_generate_messages_py[0m
+[35m[1mScanning dependencies of target pcl_msgs_generate_messages_nodejs[0m
+[  0%] Built target std_srvs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_lisp
+[  0%] Built target pcl_msgs_generate_messages_py
+[  0%] Built target pcl_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target bond_generate_messages_py[0m
+[35m[1mScanning dependencies of target pcl_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target pcl_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target pcl_msgs_generate_messages_cpp[0m
+[  0%] Built target pcl_msgs_generate_messages_cpp
+[  0%] Built target bond_generate_messages_py
+[  0%] Built target pcl_msgs_generate_messages_lisp
+[  0%] Built target pcl_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target std_srvs_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target bond_generate_messages_eus[0m
+[35m[1mScanning dependencies of target bond_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target bond_generate_messages_lisp[0m
+[  0%] Built target bond_generate_messages_lisp
+[  0%] Built target std_srvs_generate_messages_nodejs
+[  0%] Built target bond_generate_messages_nodejs
+[  0%] Built target bond_generate_messages_eus
+[35m[1mScanning dependencies of target nodelet_generate_messages_py[0m
+[35m[1mScanning dependencies of target nodelet_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target actionlib_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_nodejs[0m
+[  0%] Built target nodelet_generate_messages_py
+[  0%] Built target nodelet_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_cpp
+[  0%] Built target rosgraph_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target tf_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target roscpp_generate_messages_py[0m
+[35m[1mScanning dependencies of target roscpp_generate_messages_eus[0m
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_py[0m
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target tf_generate_messages_nodejs
+[  0%] Built target roscpp_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_py
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target pcl_ros_gencfg[0m
+[35m[1mScanning dependencies of target std_srvs_generate_messages_py[0m
+[35m[1mScanning dependencies of target std_msgs_generate_messages_cpp[0m
+[  0%] Built target rosgraph_msgs_generate_messages_eus
+[  0%] Built target std_srvs_generate_messages_py
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target pcl_ros_gencfg
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target tf_generate_messages_eus[0m
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target tf_generate_messages_cpp[0m
+[  0%] Built target rosgraph_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target tf_generate_messages_eus
+[  0%] Built target tf_generate_messages_cpp
+[35m[1mScanning dependencies of target std_msgs_generate_messages_py[0m
+[35m[1mScanning dependencies of target nodelet_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target std_msgs_generate_messages_nodejs[0m
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target nodelet_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target roscpp_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target topic_tools_generate_messages_py[0m
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_py[0m
+[  0%] Built target tf2_msgs_generate_messages_eus
+[  0%] Built target topic_tools_generate_messages_py
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_py
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_py[0m
+[35m[1mScanning dependencies of target actionlib_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target roscpp_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_py[0m
+[  0%] Built target sensor_msgs_generate_messages_py
+[  0%] Built target actionlib_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_py
+[35m[1mScanning dependencies of target tf_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_py[0m
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_cpp[0m
+[  0%] Built target nav_msgs_generate_messages_py
+[  0%] Built target dynamic_reconfigure_generate_messages_cpp
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target tf_generate_messages_lisp
+[35m[1mScanning dependencies of target roscpp_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target std_srvs_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target std_msgs_generate_messages_lisp[0m
+[  0%] Built target std_srvs_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_eus
+[  0%] Built target std_msgs_generate_messages_lisp
+[35m[1mScanning dependencies of target nav_msgs_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_py[0m
+[35m[1mScanning dependencies of target bond_generate_messages_cpp[0m
+[  0%] Built target bond_generate_messages_cpp
+[  0%] Built target nav_msgs_generate_messages_nodejs
+[  0%] Built target dynamic_reconfigure_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_py[0m
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target nodelet_topic_tools_gencfg[0m
+[  0%] Built target dynamic_reconfigure_generate_messages_nodejs
+[  0%] Built target nodelet_topic_tools_gencfg
+[  0%] Built target tf2_msgs_generate_messages_py
+[  0%] Built target sensor_msgs_generate_messages_eus
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target sensor_msgs_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target actionlib_generate_messages_eus[0m
+[35m[1mScanning dependencies of target rosgraph_msgs_generate_messages_cpp[0m
+[  0%] Built target sensor_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_eus
+[  0%] Built target sensor_msgs_generate_messages_lisp
+[  0%] Built target rosgraph_msgs_generate_messages_cpp
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target alignment_checker_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target nodelet_generate_messages_eus[0m
+[35m[1mScanning dependencies of target actionlib_generate_messages_nodejs[0m
+[  0%] Built target actionlib_msgs_generate_messages_cpp
+[  0%] Built target actionlib_generate_messages_nodejs
+[  0%] Built target nodelet_generate_messages_eus
+[  0%] Built target alignment_checker_generate_messages_cpp
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target std_msgs_generate_messages_eus[0m
+[35m[1mScanning dependencies of target tf_generate_messages_py[0m
+[35m[1mScanning dependencies of target actionlib_generate_messages_py[0m
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target tf_generate_messages_py
+[  0%] Built target actionlib_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_generate_messages_py
+[35m[1mScanning dependencies of target geometry_msgs_generate_messages_nodejs[0m
+[35m[1mScanning dependencies of target actionlib_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_lisp[0m
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_nodejs[0m
+[  0%] Built target tf2_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target actionlib_msgs_generate_messages_lisp
+[  0%] Built target tf2_msgs_generate_messages_nodejs
+[35m[1mScanning dependencies of target dynamic_reconfigure_generate_messages_eus[0m
+[35m[1mScanning dependencies of target nodelet_generate_messages_cpp[0m
+[35m[1mScanning dependencies of target dynamic_reconfigure_gencfg[0m
+[35m[1mScanning dependencies of target tf2_msgs_generate_messages_cpp[0m
+[  0%] Built target nodelet_generate_messages_cpp
+[  0%] Built target tf2_msgs_generate_messages_cpp
+[  0%] Built target dynamic_reconfigure_generate_messages_eus
+[  0%] Built target dynamic_reconfigure_gencfg
+[35m[1mScanning dependencies of target tbv_slam_gencfg[0m
+[35m[1mScanning dependencies of target tbv_slam[0m
+[  7%] [34m[1mGenerating dynamic reconfigure files from cfg/OptimizationParams.cfg: /root/tbv_ws/devel/.private/tbv_slam/include/tbv_slam/OptimizationParamsConfig.h /root/tbv_ws/devel/.private/tbv_slam/lib/python3/dist-packages/tbv_slam/cfg/OptimizationParamsConfig.py[0m
+Generating reconfiguration files for OptimizationParams in tbv_slam
+Wrote header file in /root/tbv_ws/devel/.private/tbv_slam/include/tbv_slam/OptimizationParamsConfig.h
+[  7%] Built target tbv_slam_gencfg
+[ 21%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/loopclosure.cpp.o[0m
+[ 21%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/ceresoptimizer.cpp.o[0m
+[ 28%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/pose_graph_optimization.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/posegraph.cpp.o[0m
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:[m[K In member function ‘[01m[Kvoid tbv_slam::CeresLeastSquares::BuildOptimizationProblem()[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:41:33:[m[K [01;35m[Kwarning: [m[K‘[01m[KLocalParameterization[m[K’ is deprecated: LocalParameterizations will be removed from the Ceres Solver API in version 2.2.0. Use Manifolds instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   41 |   ceres::LocalParameterization* [01;35m[Kquaternion_local_parameterization[m[K = new ceres::EigenQuaternionParameterization;
+      |                                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/local_parameterization.h:121:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  121 |     CERES_EXPORT [01;36m[KLocalParameterization[m[K {
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:41:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigenQuaternionParameterization[m[K’ is deprecated: Use EigenQuaternionManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   41 |   ceres::LocalParameterization* quaternion_local_parameterization = new ceres::[01;35m[KEigenQuaternionParameterization[m[K;
+      |                                                                                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/local/include/ceres/autodiff_local_parameterization.h:39[m[K,
+                 from [01m[K/usr/local/include/ceres/ceres.h:39[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/local_parameterization.h:233:18:[m[K [01;36m[Knote: [m[Kdeclared here
+  233 |     CERES_EXPORT [01;36m[KEigenQuaternionParameterization[m[K
+      |                  [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:44:67:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   44 |                                  quaternion_local_parameterization[01;35m[K)[m[K;
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  395 |   void [01;36m[KSetParameterization[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:46:67:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvoid ceres::Problem::SetParameterization(double*, ceres::LocalParameterization*)[m[K’ is deprecated: LocalParameterizations are deprecated. Use SetManifold instead. [[01;35m[K-Wdeprecated-declarations[m[K]
+   46 |                                  quaternion_local_parameterization[01;35m[K)[m[K;
+      |                                                                   [01;35m[K^[m[K
+In file included from [01m[K/usr/local/include/ceres/ceres.h:66[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/ceresoptimizer.h:3[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/ceresoptimizer.cpp:1[m[K:
+[01m[K/usr/local/include/ceres/problem.h:395:8:[m[K [01;36m[Knote: [m[Kdeclared here
+  395 |   void [01;36m[KSetParameterization[m[K(double* values,
+      |        [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[ 42%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/tbv_slam.cpp.o[0m
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[ 50%] [32mBuilding CXX object CMakeFiles/tbv_slam.dir/src/tbv_slam/utils.cpp.o[0m
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[ 57%] [32m[1mLinking CXX shared library /root/tbv_ws/devel/.private/tbv_slam/lib/libtbv_slam.so[0m
+[ 57%] Built target tbv_slam
+[35m[1mScanning dependencies of target tbv_slam_online[0m
+[35m[1mScanning dependencies of target odometry_training_node[0m
+[35m[1mScanning dependencies of target tbv_slam_offline[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/odometry_training_node.dir/src/odometry_training_node.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/tbv_slam_offline.dir/src/tbv_slam_offline.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/tbv_slam_online.dir/src/tbv_slam_online.cpp.o[0m
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:2[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+[ 85%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/tbv_slam/lib/tbv_slam/odometry_training_node[0m
+[ 85%] Built target odometry_training_node
+[ 92%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/tbv_slam/lib/tbv_slam/tbv_slam_offline[0m
+[ 92%] Built target tbv_slam_offline
+[100%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/tbv_slam/lib/tbv_slam/tbv_slam_online[0m
+[100%] Built target tbv_slam_online

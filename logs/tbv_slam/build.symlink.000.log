@@ -1,0 +1,14 @@
+Symlinking /root/tbv_ws/devel/include/tbv_slam/OptimizationParamsConfig.h
+Symlinking /root/tbv_ws/devel/lib/libtbv_slam.so
+Symlinking /root/tbv_ws/devel/lib/python3/dist-packages/tbv_slam/__init__.py
+Symlinking /root/tbv_ws/devel/lib/python3/dist-packages/tbv_slam/cfg/__init__.py
+Symlinking /root/tbv_ws/devel/lib/python3/dist-packages/tbv_slam/cfg/OptimizationParamsConfig.py
+Symlinking /root/tbv_ws/devel/lib/pkgconfig/tbv_slam.pc
+Symlinking /root/tbv_ws/devel/lib/tbv_slam/tbv_slam_offline
+Symlinking /root/tbv_ws/devel/lib/tbv_slam/tbv_slam_online
+Symlinking /root/tbv_ws/devel/lib/tbv_slam/odometry_training_node
+Symlinking /root/tbv_ws/devel/share/tbv_slam/docs/OptimizationParamsConfig.dox
+Symlinking /root/tbv_ws/devel/share/tbv_slam/docs/OptimizationParamsConfig-usage.dox
+Symlinking /root/tbv_ws/devel/share/tbv_slam/docs/OptimizationParamsConfig.wikidoc
+Symlinking /root/tbv_ws/devel/share/tbv_slam/cmake/tbv_slamConfig-version.cmake
+Symlinking /root/tbv_ws/devel/share/tbv_slam/cmake/tbv_slamConfig.cmake

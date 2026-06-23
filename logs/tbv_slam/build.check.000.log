@@ -1,0 +1,216 @@
+CMake Warning (dev) at CMakeLists.txt:2 (project):
+  Policy CMP0048 is not set: project() command manages VERSION variables.
+  Run "cmake --help-policy CMP0048" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  The following variable(s) would be set to empty:
+
+    CMAKE_PROJECT_VERSION
+    CMAKE_PROJECT_VERSION_MAJOR
+    CMAKE_PROJECT_VERSION_MINOR
+    CMAKE_PROJECT_VERSION_PATCH
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+[36m--[0m Found PythonInterp: /usr/bin/python3.8 (found suitable version "3.8.10", minimum required is "3.8")
+[36m--[0m Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+[36m--[0m Eigen found (include: /usr/include/eigen3, version: 3.3.7)
+[36m--[0m The imported target "vtkParseOGLExt" references the file
+   "/usr/bin/vtkParseOGLExt-7.1"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+[36m--[0m The imported target "vtkRenderingPythonTkWidgets" references the file
+   "/usr/lib/x86_64-linux-gnu/libvtkRenderingPythonTkWidgets.so"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+[36m--[0m The imported target "vtk" references the file
+   "/usr/bin/vtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+[36m--[0m The imported target "pvtk" references the file
+   "/usr/bin/pvtk"
+but this file does not exist.  Possible reasons include:
+* The file was deleted, renamed, or moved to another location.
+* An install or uninstall procedure did not complete successfully.
+* The installation package was faulty and contained
+   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"
+but not all the files it references.
+
+[36m--[0m Checking for module 'libusb-1.0'
+[36m--[0m   No package 'libusb-1.0' found
+[36m--[0m Could NOT find USB_10 (missing: USB_10_LIBRARY USB_10_INCLUDE_DIR)
+[36m--[0m OpenNI disabled because libusb-1.0 not found.
+** WARNING ** io features related to openni will be disabled
+[36m--[0m Checking for module 'libusb-1.0'
+[36m--[0m   No package 'libusb-1.0' found
+[36m--[0m Could NOT find USB_10 (missing: USB_10_LIBRARY USB_10_INCLUDE_DIR)
+[36m--[0m OpenNI 2 disabled because libusb-1.0 not found.
+** WARNING ** io features related to openni2 will be disabled
+** WARNING ** io features related to pcap will be disabled
+** WARNING ** io features related to png will be disabled
+[36m--[0m LIBUSB_1_LIBRARY (missing: LIBUSB_1_INCLUDE_DIR)
+** WARNING ** io features related to libusb-1.0 will be disabled
+[36m--[0m Checking for module 'libusb-1.0'
+[36m--[0m   No package 'libusb-1.0' found
+[36m--[0m Could NOT find USB_10 (missing: USB_10_LIBRARY USB_10_INCLUDE_DIR)
+[36m--[0m OpenNI disabled because libusb-1.0 not found.
+** WARNING ** visualization features related to openni will be disabled
+[36m--[0m Checking for module 'libusb-1.0'
+[36m--[0m   No package 'libusb-1.0' found
+[36m--[0m Could NOT find USB_10 (missing: USB_10_LIBRARY USB_10_INCLUDE_DIR)
+[36m--[0m OpenNI 2 disabled because libusb-1.0 not found.
+** WARNING ** visualization features related to openni2 will be disabled
+[36m--[0m QHULL found (include: /usr/include, lib: optimized;/usr/lib/x86_64-linux-gnu/libqhull.so;debug;/usr/lib/x86_64-linux-gnu/libqhull.so)
+[36m--[0m Checking for module 'libusb-1.0'
+[36m--[0m   No package 'libusb-1.0' found
+[36m--[0m Could NOT find USB_10 (missing: USB_10_LIBRARY USB_10_INCLUDE_DIR)
+[36m--[0m OpenNI disabled because libusb-1.0 not found.
+** WARNING ** apps features related to openni will be disabled
+[36m--[0m looking for PCL_COMMON
+[36m--[0m looking for PCL_KDTREE
+[36m--[0m looking for PCL_OCTREE
+[36m--[0m looking for PCL_SEARCH
+[36m--[0m looking for PCL_SAMPLE_CONSENSUS
+[36m--[0m looking for PCL_FILTERS
+[36m--[0m looking for PCL_2D
+[36m--[0m looking for PCL_GEOMETRY
+[36m--[0m looking for PCL_IO
+[36m--[0m looking for PCL_FEATURES
+[36m--[0m looking for PCL_ML
+[36m--[0m looking for PCL_SEGMENTATION
+[36m--[0m looking for PCL_VISUALIZATION
+[36m--[0m looking for PCL_SURFACE
+[36m--[0m looking for PCL_REGISTRATION
+[36m--[0m looking for PCL_KEYPOINTS
+[36m--[0m looking for PCL_TRACKING
+[36m--[0m looking for PCL_RECOGNITION
+[36m--[0m looking for PCL_STEREO
+[36m--[0m looking for PCL_APPS
+[36m--[0m looking for PCL_IN_HAND_SCANNER
+[36m--[0m looking for PCL_POINT_CLOUD_EDITOR
+[36m--[0m looking for PCL_OUTOFCORE
+[36m--[0m looking for PCL_PEOPLE
+[36m--[0m Using CATKIN_DEVEL_PREFIX: /root/tbv_ws/devel/.private/tbv_slam
+[36m--[0m Using CMAKE_PREFIX_PATH: /root/tbv_ws/devel;/opt/ros/noetic
+[36m--[0m This workspace overlays: /root/tbv_ws/devel;/opt/ros/noetic
+[36m--[0m Found PythonInterp: /usr/bin/python3.8 (found suitable version "3.8.10", minimum required is "3")
+[36m--[0m Using PYTHON_EXECUTABLE: /usr/bin/python3.8
+[36m--[0m Using Debian Python package layout
+[36m--[0m Using empy: /usr/lib/python3/dist-packages/em.py
+[36m--[0m Using CATKIN_ENABLE_TESTING: ON
+[36m--[0m Call enable_testing()
+[36m--[0m Using CATKIN_TEST_RESULTS_DIR: /root/tbv_ws/build/tbv_slam/test_results
+[36m--[0m Forcing gtest/gmock from source, though one was otherwise available.
+[36m--[0m Found gtest sources under '/usr/src/googletest': gtests will be built
+[36m--[0m Found gmock sources under '/usr/src/googletest': gmock will be built
+[36m--[0m Found PythonInterp: /usr/bin/python3.8 (found version "3.8.10")
+[36m--[0m Using Python nosetests: /usr/bin/nosetests3
+[36m--[0m catkin 0.8.12
+[36m--[0m BUILD_SHARED_LIBS is on
+[36m--[0m Using these message generators: gencpp;geneus;genlisp;gennodejs;genpy
+[36m--[0m Found OpenMP_C: -fopenmp
+[36m--[0m Found OpenMP_CXX: -fopenmp
+[36m--[0m Found OpenMP: TRUE
+[36m--[0m Found AMD headers in: /usr/include/suitesparse
+[36m--[0m Found AMD library: /usr/lib/x86_64-linux-gnu/libamd.so
+[36m--[0m Found CAMD headers in: /usr/include/suitesparse
+[36m--[0m Found CAMD library: /usr/lib/x86_64-linux-gnu/libcamd.so
+[36m--[0m Found CCOLAMD headers in: /usr/include/suitesparse
+[36m--[0m Found CCOLAMD library: /usr/lib/x86_64-linux-gnu/libccolamd.so
+[36m--[0m Found CHOLMOD headers in: /usr/include/suitesparse
+[36m--[0m Found CHOLMOD library: /usr/lib/x86_64-linux-gnu/libcholmod.so
+[36m--[0m Found COLAMD headers in: /usr/include/suitesparse
+[36m--[0m Found COLAMD library: /usr/lib/x86_64-linux-gnu/libcolamd.so
+[36m--[0m Found SPQR headers in: /usr/include/suitesparse
+[36m--[0m Found SPQR library: /usr/lib/x86_64-linux-gnu/libspqr.so
+[36m--[0m Found Config headers in: /usr/include/suitesparse
+[36m--[0m Found Config library: /usr/lib/x86_64-linux-gnu/libsuitesparseconfig.so
+[36m--[0m Found Intel Thread Building Blocks (TBB) library (2020.1 / 11101) include location: . Assuming SuiteSparseQR was compiled with TBB.
+[36m--[0m Adding librt to SuiteSparse_config libraries (required on Linux & Unix [not OSX] if SuiteSparse is compiled with timing).
+[36m--[0m Could NOT find METIS (missing: METIS_INCLUDE_DIR METIS_LIBRARY)
+[36m--[0m Found required Ceres dependency: Eigen version 3.3.7 in /usr/lib/cmake/eigen3
+[36m--[0m Found required Ceres dependency: glog
+[36m--[0m Found required Ceres dependency: gflags
+[36m--[0m Found Ceres version: 2.1.0 installed in: /usr/local with components: [EigenSparse, SparseLinearAlgebraLibrary, LAPACK, SuiteSparse, CXSparse, SchurSpecializations, Multithreading]
+CMake Warning (dev) at CMakeLists.txt:47 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable PCL_ROOT is set to:
+
+    /usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+[33m[1mCMake Warning[0m at /opt/ros/noetic/share/catkin/cmake/catkin_package.cmake:166 (message):
+  catkin_package() DEPENDS on 'Eigen3' but neither 'Eigen3_INCLUDE_DIRS' nor
+  'Eigen3_LIBRARIES' is defined.
+[36mCall Stack (most recent call first):[0m
+  /opt/ros/noetic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  CMakeLists.txt:54 (catkin_package)
+
+
+[36m--[0m Configuring done
+CMake Warning (dev) at CMakeLists.txt:97 (add_dependencies):
+  Policy CMP0046 is not set: Error on non-existent dependency in
+  add_dependencies.  Run "cmake --help-policy CMP0046" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+
+  The dependency target "/usr/lib/x86_64-linux-gnu/libboost_date_time.so" of
+  target "tbv_slam" does not exist.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at CMakeLists.txt:97 (add_dependencies):
+  Policy CMP0046 is not set: Error on non-existent dependency in
+  add_dependencies.  Run "cmake --help-policy CMP0046" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+
+  The dependency target "/usr/lib/x86_64-linux-gnu/libboost_filesystem.so" of
+  target "tbv_slam" does not exist.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at CMakeLists.txt:97 (add_dependencies):
+  Policy CMP0046 is not set: Error on non-existent dependency in
+  add_dependencies.  Run "cmake --help-policy CMP0046" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+
+  The dependency target "/usr/lib/x86_64-linux-gnu/libboost_iostreams.so" of
+  target "tbv_slam" does not exist.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at CMakeLists.txt:97 (add_dependencies):
+  Policy CMP0046 is not set: Error on non-existent dependency in
+  add_dependencies.  Run "cmake --help-policy CMP0046" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+
+  The dependency target "/usr/lib/x86_64-linux-gnu/libboost_regex.so" of
+  target "tbv_slam" does not exist.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at CMakeLists.txt:97 (add_dependencies):
+  Policy CMP0046 is not set: Error on non-existent dependency in
+  add_dependencies.  Run "cmake --help-policy CMP0046" for policy details.
+  Use the cmake_policy command to set the policy and suppress this warning.
+
+  The dependency target "/usr/lib/x86_64-linux-gnu/libboost_system.so" of
+  target "tbv_slam" does not exist.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+[36m--[0m Generating done
+[36m--[0m Build files have been written to: /root/tbv_ws/build/tbv_slam

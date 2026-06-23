@@ -1,0 +1,29 @@
+[35m[1mScanning dependencies of target cfear_radarodometry[0m
+[  5%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/utils.cpp.o[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/pointnormal.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/registration.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/n_scan_normal.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_filters.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/odometrykeyframefuser.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/statistics.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/cfar.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/types.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_driver.cpp.o[0m
+[ 55%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/eval_trajectory.cpp.o[0m
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:[m[K In member function ‘[01m[Kvoid CFEAR_Radarodometry::radarDriver::Process()[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:90:55:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kcv::ml::EM::getCovs()[m[K’
+   90 |         std::vector<cv::Mat> covs = em_model->getCovs([01;31m[K)[m[K;
+      |                                                       [01;31m[K^[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/radar_driver.cpp:1[m[K:
+[01m[K/usr/include/opencv4/opencv2/ml.hpp:907:26:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual void cv::ml::EM::getCovs(std::vector<cv::Mat>&) const[m[K’
+  907 |     CV_WRAP virtual void [01;36m[KgetCovs[m[K(CV_OUT std::vector<Mat>& covs) const = 0;
+      |                          [01;36m[K^~~~~~~[m[K
+[01m[K/usr/include/opencv4/opencv2/ml.hpp:907:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/registration.cpp:[m[K In member function ‘[01m[Kdouble CFEAR_Radarodometry::Registration::Weights::GetWeight(CFEAR_Radarodometry::weightoption)[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/registration.cpp:75:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+   75 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+make[2]: *** [CMakeFiles/cfear_radarodometry.dir/build.make:141: CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_driver.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[1]: *** [CMakeFiles/Makefile2:1549: CMakeFiles/cfear_radarodometry.dir/all] Error 2
+make: *** [Makefile:141: all] Error 2

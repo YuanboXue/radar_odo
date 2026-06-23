@@ -1,0 +1,61 @@
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/loopclosure.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/tbv_slam.h:45[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam/tbv_slam.cpp:1[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:46[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/AlignmentQuality.h:19[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:2[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/usr/include/pcl-1.10/pcl/kdtree/flann.h:43:13:[m[K [01;35m[Kwarning: [m[KThis header is deprecated and will be removed in an upcoming release.
+   43 | PCL_PRAGMA_W[01;35m[KARNING("This header is deprecated and will be removed in an upcoming re[m[Klease.")
+      |             [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/odometry_training_node.cpp:23[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_offline.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]
+In file included from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/include/tbv_slam/loopclosure.h:53[m[K,
+                 from [01m[K/root/tbv_ws/src/tbv_slam_public/tbv_slam/src/tbv_slam_online.cpp:12[m[K:
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::numpy_[m[K’ [[01;35m[K-Wattributes[m[K]
+   32 | class [01;35m[KPythonClassifierInterface[m[K{
+      |       [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/tbv_ws/src/tbv_slam_public/coral_alignment_quality/include/alignment_checker/alignmentinterface.h:32:7:[m[K [01;35m[Kwarning: [m[K‘[01m[KCorAlignment::PythonClassifierInterface[m[K’ declared with greater visibility than the type of its field ‘[01m[KCorAlignment::PythonClassifierInterface::py_clf_[m[K’ [[01;35m[K-Wattributes[m[K]

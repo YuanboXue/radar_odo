@@ -1,0 +1,9 @@
+tbv_slam_public/cfear_radarodometry
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/libcfear_radarodometry.so /root/tbv_ws/devel/lib/libcfear_radarodometry.so
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/offline_odometry /root/tbv_ws/devel/lib/cfear_radarodometry/offline_odometry
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/eval_node /root/tbv_ws/devel/lib/cfear_radarodometry/eval_node
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/radar_filter_node /root/tbv_ws/devel/lib/cfear_radarodometry/radar_filter_node
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/cfear_radarodometry_node /root/tbv_ws/devel/lib/cfear_radarodometry/cfear_radarodometry_node
+/root/tbv_ws/devel/.private/cfear_radarodometry/lib/pkgconfig/cfear_radarodometry.pc /root/tbv_ws/devel/lib/pkgconfig/cfear_radarodometry.pc
+/root/tbv_ws/devel/.private/cfear_radarodometry/share/cfear_radarodometry/cmake/cfear_radarodometryConfig-version.cmake /root/tbv_ws/devel/share/cfear_radarodometry/cmake/cfear_radarodometryConfig-version.cmake
+/root/tbv_ws/devel/.private/cfear_radarodometry/share/cfear_radarodometry/cmake/cfear_radarodometryConfig.cmake /root/tbv_ws/devel/share/cfear_radarodometry/cmake/cfear_radarodometryConfig.cmake

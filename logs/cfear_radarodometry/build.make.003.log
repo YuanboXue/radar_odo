@@ -1,0 +1,20 @@
+[35m[1mScanning dependencies of target cfear_radarodometry[0m
+[  5%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry.dir/src/cfear_radarodometry/radar_driver.cpp.o[0m
+[ 10%] [32m[1mLinking CXX shared library /root/tbv_ws/devel/.private/cfear_radarodometry/lib/libcfear_radarodometry.so[0m
+[ 60%] Built target cfear_radarodometry
+[35m[1mScanning dependencies of target radar_filter_node[0m
+[35m[1mScanning dependencies of target cfear_radarodometry_node[0m
+[35m[1mScanning dependencies of target eval_node[0m
+[35m[1mScanning dependencies of target offline_odometry[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/radar_filter_node.dir/src/radar_filter_node.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/eval_node.dir/src/eval_node.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/cfear_radarodometry_node.dir/src/cfear_radarodometry_node.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/offline_odometry.dir/src/offline_odometry.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/radar_filter_node[0m
+[ 85%] Built target radar_filter_node
+[ 90%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/eval_node[0m
+[ 90%] Built target eval_node
+[ 95%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/cfear_radarodometry_node[0m
+[ 95%] Built target cfear_radarodometry_node
+[100%] [32m[1mLinking CXX executable /root/tbv_ws/devel/.private/cfear_radarodometry/lib/cfear_radarodometry/offline_odometry[0m
+[100%] Built target offline_odometry

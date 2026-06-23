@@ -1,0 +1,1 @@
+/root/tbv_ws/devel/.private/alignment_checker/share/common-lisp/ros/alignment_checker/srv/_package.lisp

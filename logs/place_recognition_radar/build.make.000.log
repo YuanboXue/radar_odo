@@ -1,0 +1,6 @@
+[35m[1mScanning dependencies of target place_recognition_radar[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/place_recognition_radar.dir/src/place_recognition_radar/Scancontext.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/place_recognition_radar.dir/src/place_recognition_radar/EvaluationManager.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/place_recognition_radar.dir/src/place_recognition_radar/RadarScancontext.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /root/tbv_ws/devel/.private/place_recognition_radar/lib/libplace_recognition_radar.so[0m
+[100%] Built target place_recognition_radar

@@ -1,0 +1,4 @@
+Symlinking /root/tbv_ws/devel/lib/libplace_recognition_radar.so
+Symlinking /root/tbv_ws/devel/lib/pkgconfig/place_recognition_radar.pc
+Symlinking /root/tbv_ws/devel/share/place_recognition_radar/cmake/place_recognition_radarConfig-version.cmake
+Symlinking /root/tbv_ws/devel/share/place_recognition_radar/cmake/place_recognition_radarConfig.cmake

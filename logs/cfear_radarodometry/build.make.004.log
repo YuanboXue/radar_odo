@@ -1,0 +1,5 @@
+[ 60%] Built target cfear_radarodometry
+[ 90%] Built target eval_node
+[ 90%] Built target radar_filter_node
+[ 90%] Built target cfear_radarodometry_node
+[100%] Built target offline_odometry

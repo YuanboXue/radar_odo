@@ -1,0 +1,14 @@
+\subsubsection usage Usage
+\verbatim
+<node name="tbv_slam" pkg="tbv_slam" type="tbv_slam">
+  <param name="replace_cov_by_identity" type="bool" value="True" />
+  <param name="odom_vxx" type="double" value="0.01" />
+  <param name="odom_vyy" type="double" value="0.01" />
+  <param name="odom_vtt" type="double" value="0.001" />
+  <param name="loop_vxx" type="double" value="0.01" />
+  <param name="loop_vyy" type="double" value="0.01" />
+  <param name="loop_vtt" type="double" value="0.001" />
+  <param name="loop_scaling" type="double" value="500000.0" />
+</node>
+\endverbatim
+

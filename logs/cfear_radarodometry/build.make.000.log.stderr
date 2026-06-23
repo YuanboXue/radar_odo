@@ -1,0 +1,4 @@
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/registration.cpp:[m[K In member function ‘[01m[Kdouble CFEAR_Radarodometry::Registration::Weights::GetWeight(CFEAR_Radarodometry::weightoption)[m[K’:
+[01m[K/root/tbv_ws/src/tbv_slam_public/cfear_radarodometry/src/cfear_radarodometry/registration.cpp:75:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K-Wreturn-type[m[K]
+   75 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
