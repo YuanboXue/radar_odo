@@ -1,0 +1,4 @@
+frame_name,variant_name,runtime_sec,total_detections,detections_0_40m,detections_40_160m,detections_160_350m,detections_gt_350m,threshold_value,gmm_num_components,gmm_means,gmm_weights
+000001.png,Baseline_V8,0.224451,641,22,116,217,286,near_raw=0.9950|mid_raw=0.9850|far_raw=0.9800|vfar_raw=0.9800|near_res=0.9980|mid_res=0.9960|far_res=0.9965|vfar_res=0.9970,,,
+000001.png,GlobalPercentileRaw,0.080842,335,0,133,106,96,0.454902,,,
+000001.png,GlobalGMMRaw,2.271129,360,0,139,125,96,0.171201,3,0.072271;0.181556;0.296397,0.187230;0.746745;0.066026
